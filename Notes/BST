@@ -1,0 +1,11 @@
+#Binary search tree
+all values in left sub tree < parent
+All values in right subtree >= parent
+
+#traversal : MEthods ::
+1.Inorder :visit nodes ---> left subtree -- Root --Right Subtree (Rule followed by every subtree)
+-- gives elements in asc order
+
+2.PreOrder :Root -- Left Subtree --Right subtree
+
+3.PostOrder : Left -- Rght -- Root
