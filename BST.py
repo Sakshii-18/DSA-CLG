@@ -94,8 +94,8 @@ class BST:
         else :
             print(rt.data,end=" ")
             self.preorder(rt.left)
-            self.preorder(rt.right
-                          )
+            self.preorder(rt.right)
+            
     def postorder(self,rt):
         if rt is None:
             return
@@ -166,7 +166,7 @@ print("\n total num of nodes in left subtree :",b1.cnt)
 
 b1.cnt = 0
 b1.count_nodes(b1.root.right)
-print("\n total num of nodes in right subtree :",b1.cnt)
+print("\n total num of nodes in righttraverse subtree :",b1.cnt)
 
 if b1.search(50):
     print("\n found the node!")
