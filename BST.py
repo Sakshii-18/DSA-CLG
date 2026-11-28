@@ -59,7 +59,7 @@ class BST:
         return temp
                 
                         
-    def inorder(self,rt):
+    def inorder(self,rt): ## Left -> root -> Right
         if rt is None:
             return
         else :
@@ -73,7 +73,7 @@ class BST:
             return
         else :
             self.count_leaf(rt.left)
-            if rt.left is not None or rt.right is not None:
+            if rt.left is None and rt.right is None:
                 self.cnt +=1
             print(rt.data,end=" ")
             self.count_leaf(rt.right)
@@ -159,6 +159,11 @@ b1.maxmin(b1.root)
 
 b1.count_leaf(b1.root)
 print("\n total no of leaf nodes : " , b1.cnt)
+
+b1.cnt = 0
+b1.count_nodes(b1.root)
+
+print("\n Total nodes:", b1.cnt)
 
 b1.cnt = 0
 b1.count_nodes(b1.root.left)

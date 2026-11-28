@@ -45,7 +45,8 @@ class SLL:
                 p +=1
             new_node.next = temp.next
             temp.next = new_node
-     #delete        
+            
+    #delete        
     def delete(self,value):
         temp = self.head
         if(temp.data == value): #first node to delete
@@ -57,34 +58,25 @@ class SLL:
                 if temp ==None:
                     print("Value isn't present")
                     return
-                prev.next = temp.next
-                temp = None
+            prev.next = temp.next
+            temp = None
+            
     #delmiddle value            
     
     def findMiddle(self):
         p1 = self.head
         p2 = self.head
-        prev = None
 
         while p2 and p2.next:
-            prev = p1
             p1 = p1.next
             p2 = p2.next.next
-
         if p1:
             print("Middle Node:", p1.data)
-            if prev:
-                prev.next = p1.next
-            else:
-                self.head = p1.next
-                p1 = None
         else:
             print("List is empty")
 
             
-            def Delete(self): #delete 1st and last node
-                temp1 = self.head
-                temp1 = None
+    def Delete(self): #delete 1st and last node
                 prev = None
                 temp = self.head = self.head.next
                 while temp.next :
@@ -92,6 +84,12 @@ class SLL:
                     temp = temp.next
                 prev.next = None
                 temp = None
+                
+    def delete_alternate(self):
+        temp = self.head
+        while temp and temp.next:
+            temp.next = temp.next.next   # Skip the next node!
+            temp = temp.next             # Move to the next kept node
             
             
 l1 = SLL()
@@ -115,3 +113,7 @@ l1.display()
 
 print("Middle Value :")
 l1.findMiddle()
+
+print("Delete alternate : ")
+l1.delete_alternate()
+l1.display()
